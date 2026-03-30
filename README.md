@@ -53,4 +53,4 @@ I'm open to conversations, feedback on my work, and opportunities.
 
 - 📍 Based in Armenia
 - 💼 LinkedIn: *coming soon*
-- 📬 Reach me at: *your email here*
+- 📬 Reach me at: robertstepanyan557@gmail.com
